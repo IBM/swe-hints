@@ -273,7 +273,7 @@ is not kept by step 2, so every Java type renders as a class.
 
 | symptom | cause and fix |
 |---|---|
-| `TypeError: __init__() takes exactly 1 argument` | wrong tree-sitter; reinstall with `pip install -r requirements.txt` (or `requirements-lock.txt`), which pins `tree-sitter==0.21.3` |
+| `TypeError: __init__() takes exactly 1 argument` | wrong tree-sitter; reinstall with `pip install -r requirements.txt`, which pins `tree-sitter==0.21.3` |
 | `Repo not found: repos/.../<name>` | clone missing or named differently; see [repos/README.md](../repos/README.md) |
 | `CalledProcessError(128, ['git', 'checkout', ...])` | base commit not in the clone; fetch it by hash ([repos/README.md](../repos/README.md)) |
 | every instance empty after step 2 | `test_patch` empty or folded into `patch`; split it (section 1) |

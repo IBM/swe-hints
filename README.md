@@ -64,7 +64,7 @@ repository-level coding benchmarks.</em>
 ```bash
 git clone git@github.com:IBM/swe-hints.git && cd swe-hints
 python3.12 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt     # or requirements-lock.txt: the exact versions we tested
+pip install -r requirements.txt
 ```
 
 The `tree-sitter==0.21.3` pin in `requirements.txt` is required: a newer version makes the
